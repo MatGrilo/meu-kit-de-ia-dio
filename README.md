@@ -75,9 +75,9 @@ decisão final é minha.
 
 Rodei os dois atalhos em uma conversa com a IA, usando o cenário fictício.
 
-![Atalho 1: o prompt colado e o início da pauta](prints/01-atalho1-prompt-e-inicio-da-pauta.png)
+![Atalho 1: o prompt colado e o início da pauta](01-atalho1-prompt-e-inicio-da-pauta.png)
 
-![Atalho 2: o prompt de pesquisa e o início da resposta com fontes](prints/02-atalho2-pesquisa.png)
+![Atalho 2: o prompt de pesquisa e o início da resposta com fontes](02-atalho2-pesquisa.png)
 
 O que observei:
 
@@ -127,7 +127,7 @@ Antes de começar, mostre como pretende realizar essa tarefa.
 
 Pedi o plano antes de a IA começar, como manda a última linha da delegação. Ela respondeu com um ponto de partida (reaproveitar a pauta e a pesquisa já feitas), cinco passos e a lista de limites que ia respeitar. Os cinco passos: fixar só os fatos que informei, corrigir a versão anterior que sugeria a curva típica, montar a pauta em uma página, pesquisar só o que sustenta as sugestões (com fonte, ou marcado como "a confirmar") e conferir antes de entregar. Os limites: não enviar mensagem nem e-mail, não mexer no calendário, não criar nem alterar arquivos fora da conversa e esperar a minha aprovação para qualquer ação além do texto.
 
-![Plano que a IA apresentou antes de começar](prints/04-plano-da-ia.png)
+![Plano que a IA apresentou antes de começar](04-plano-da-ia.png)
 
 Li o plano e comparei com os limites da delegação. Ajuste que fiz antes de a IA começar: nenhum, o plano já respeitava os limites.
 
@@ -135,7 +135,7 @@ Li o plano e comparei com os limites da delegação. Ajuste que fiz antes de a I
 
 A IA entregou a pauta final e a pesquisa sobre curva de carga típica ou medida, reunidas em um arquivo: tabela de tópicos com tempo, fatos, sugestões, cinco perguntas ao orientador (cada uma com o próximo passo esperado), um campo de registro para preencher durante a reunião e a comparação nos meus três critérios, com a lista de fontes.
 
-![Início da pauta final entregue pela IA](prints/03-resultado-pauta-final.png)
+![Início da pauta final entregue pela IA](03-resultado-pauta-final.png)
 
 Como conferi antes de usar:
 
